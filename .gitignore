@@ -1,0 +1,24 @@
+*venv/
+**/__pycache__/
+**/*.pyc
+# ide
+.idea
+.vscode
+.chroma
+*.key
+*.crt
+apps/utils/init
+*.bak
+apps/embedding
+logs
+.git-credentials
+.ruff_cache/
+config
+uv.lock
+node_modules/
+package-lock.json
+package.json
+database/
+ocr/
+
+!mcp_center/config/

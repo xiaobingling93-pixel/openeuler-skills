@@ -1,11 +1,11 @@
 ---
 name: ag_cli
-description: AtomGit CLI (ag) tool for managing repositories, pull requests, issues, and other Git operations on AtomGit platform. Provides commands for authentication, repository management, PR/issue handling, and more.
+description: AtomGit CLI (ag) tool for managing repositories, pull requests, issues, and other Git operations on AtomGit platform. Provides commands for authentication, repository management, PR/issue handling, and more. This Python version maintains all functionality of the original Go version.
 ---
 
 # AtomGit CLI (ag) Skill Guide
 
-This skill enables interaction with AtomGit platform through the command-line interface. Use when the user needs to perform Git operations, manage repositories, handle pull requests, issues, or manage their AtomGit account.
+This skill enables interaction with AtomGit platform through the command-line interface. Use when the user needs to perform Git operations, manage repositories, handle pull requests, issues, or manage their AtomGit account. This Python version maintains all functionality of the original Go version.
 
 ## Tool Overview
 
@@ -62,6 +62,11 @@ ag repo clone owner/repo
 ag repo fork owner/repo --name my-fork --public
 ```
 
+**Delete a repository**:
+```
+ag repo delete owner/repo --yes
+```
+
 ### Pull Request Operations
 
 **List PRs**:
@@ -83,6 +88,11 @@ ag pr create owner/repo --title "Fix bug" --body "Description" --base master --h
 **Close a PR**:
 ```
 ag pr close owner/repo 123
+```
+
+**Edit a PR**:
+```
+ag pr edit owner/repo 123 --title "New title" --body "New description"
 ```
 
 ### Issue Management

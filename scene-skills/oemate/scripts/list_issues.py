@@ -4,7 +4,7 @@ import sys
 import requests
 from pathlib import Path
 
-MEMORY_DIR = Path("/root/.agents/skills/oe-mate/.memory")
+MEMORY_DIR = Path("/root/.agents/skills/oemate/.memory")
 TOKEN_FILE = MEMORY_DIR / "credentials.json"
 
 def load_token():

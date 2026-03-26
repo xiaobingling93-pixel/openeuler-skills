@@ -1,5 +1,5 @@
 ---
-name: oe-mate
+name: oemate
 description: Manage GitCode open source community work for openEuler. Handle issues, review PRs, debug CI failures. Targets openeuler and src-openeuler organizations. Use when user mentions GitCode, community contribution, issue/PR management, CI build failures, or openEuler.
 ---
 

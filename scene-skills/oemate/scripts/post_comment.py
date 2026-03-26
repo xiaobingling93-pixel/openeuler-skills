@@ -4,7 +4,7 @@ import sys
 sys.path.insert(0, __file__.rsplit('/', 1)[0])
 from auth import get_token, api_post, api_get
 
-OE_MATE_PREFIX = "此评论来自oe-mate\n\n"
+OEMATE_PREFIX = "此评论来自oemate\n\n"
 
 def get_current_user():
     token = get_token()
@@ -41,6 +41,6 @@ if __name__ == "__main__":
     if has_commented(repo, number):
         print(f"⚠️ Already commented on this issue, skipping.")
     else:
-        full_comment = OE_MATE_PREFIX + args.comment
+        full_comment = OEMATE_PREFIX + args.comment
         result = post_comment(repo, number, full_comment)
         print(f"✅ Comment posted: {result.get('html_url', 'success')}")

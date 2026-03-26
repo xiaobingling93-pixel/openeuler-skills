@@ -3,7 +3,7 @@ import argparse
 import requests
 from pathlib import Path
 
-MEMORY_DIR = Path("/root/.agents/skills/oe-mate/.memory")
+MEMORY_DIR = Path("/root/.agents/skills/oemate/.memory")
 TOKEN_FILE = MEMORY_DIR / "credentials.json"
 QUICK_ISSUE_API = "https://quickissue.openeuler.org"
 
